@@ -1,0 +1,15 @@
+{
+  "id": "pushcraft-trailer",
+  "title": "PushCraft — Official Trailer",
+  "description": "PushCraft gameplay trailer supplied by Romany Samir.",
+  "published": null,
+  "category": "Game trailer",
+  "project": "pushcraft",
+  "thumbnail": "media/projects/pushcraft-trailer-poster.jpg",
+  "url": "https://romanysamir.com/media/pushcraft/pushcraft-trailer.mp4",
+  "source": "PushCraft Trailer14.mp4, supplied by the developer",
+  "provider": "local",
+  "embedUrl": "media/pushcraft/pushcraft-trailer.mp4",
+  "sourceLabel": "Romany Samir",
+  "titleType": "Developer-supplied trailer"
+}

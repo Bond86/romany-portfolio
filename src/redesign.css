@@ -21,3 +21,74 @@
 .intro-avatar{width:56px;height:56px;border-radius:50%;object-fit:cover;border:3px solid var(--paper);box-shadow:0 0 0 1px var(--line);flex-shrink:0}.about-photo{margin:0;max-width:430px;min-width:0}.about-photo>img{aspect-ratio:1;object-fit:cover;width:100%;height:auto;border-radius:130px 130px 18px 18px}.about-photo>figcaption{display:flex;flex-direction:column;gap:8px;margin-top:20px}.about-photo strong{font:600 22px Manrope,sans-serif;letter-spacing:-.04em}.about-photo figcaption>span{font-size:11px;color:var(--muted)}@media(max-width:600px){.intro-avatar{width:45px;height:45px}.hello{gap:8px}.about-photo{max-width:360px}}
 
 .hero-film.showreel-film{aspect-ratio:16/9;background:#142d27}.showreel-film>img{object-fit:contain;object-position:center}.video-modal>video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#142d27}
+
+/* PushCraft: industrial game showcase, with the creator's wider portfolio below. */
+.pushcraft-home{--game-bg:#101419;--game-surface:#1a2027;--game-text:#f4f4ed;--game-muted:#bdc4cb;--game-gold:#ffce55;background:var(--game-bg);color:var(--game-text)}
+.pushcraft-home .section{padding-top:84px;padding-bottom:84px}
+.pushcraft-hero{position:relative;isolation:isolate;min-height:740px;display:flex;align-items:center;overflow:hidden;border-bottom:1px solid #41454a}
+.pushcraft-backdrop{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:65% center;z-index:-2}
+.pushcraft-hero::before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,13,18,.97) 0%,rgba(9,13,18,.88) 36%,rgba(9,13,18,.24) 100%),linear-gradient(0deg,#101419,transparent 40%);z-index:-1}
+.pushcraft-hero-content{width:100%;position:relative}
+.creator-credit{display:inline-flex;align-items:center;gap:13px;font-size:14px;font-weight:700;letter-spacing:.08em;margin-bottom:40px}
+.creator-credit img{border-radius:50%;object-fit:cover;border:1px solid #79818a}
+.creator-credit small{display:block;font-size:14px;font-weight:400;letter-spacing:0;color:var(--game-muted);margin-top:4px}
+.game-kicker{font-size:14px;font-weight:700;letter-spacing:.14em;color:var(--game-gold);line-height:1.6;margin:0 0 22px}
+.pushcraft-hero h1{font-size:clamp(68px,8.8vw,140px);letter-spacing:-.075em;line-height:1.05;margin:0 0 20px;font-weight:800}
+.pushcraft-hero h1>span:first-child{color:var(--game-gold)}
+.game-title-dot{color:#fff}
+.game-tagline{font-size:clamp(23px,3vw,34px);font-weight:600;letter-spacing:-.03em;margin:0 0 22px}
+.game-intro{font-size:18px;line-height:1.75;max-width:540px;color:#d4d9dc;margin:0 0 30px}
+.game-actions{display:flex;align-items:center;flex-wrap:wrap;gap:16px;margin-top:30px}
+.pushcraft-home .button{border-radius:6px;min-height:54px;padding:16px 24px;font-size:16px;font-weight:700;gap:10px}
+.pushcraft-home .steam-button{background:var(--game-gold);color:#171a1e;border:1px solid var(--game-gold)}
+.pushcraft-home .steam-button:hover{background:#ffe5a0;border-color:#ffe5a0}
+.pushcraft-home .game-secondary{background:#202830;color:#fff;border:1px solid #65717b}
+.pushcraft-home .game-secondary:hover{background:#35404b}
+.game-hero-facts{display:flex;flex-wrap:wrap;gap:22px;color:#d0d4d7;margin-top:35px;font-size:14px}
+.game-hero-facts span{display:flex;align-items:center;gap:8px}
+.game-hero-facts svg{color:var(--game-gold)}
+.hero-bottom-note{position:absolute;right:40px;bottom:28px;font-size:12px;letter-spacing:.15em;color:#aab1b9}
+.pushcraft-home h2{font-size:clamp(34px,4.5vw,65px);line-height:1.12;letter-spacing:-.045em;margin:0}
+.pushcraft-home h2 em{font-style:normal;color:var(--game-gold)}
+.pushcraft-home .section-heading{align-items:end;margin-bottom:32px;gap:25px}
+.pushcraft-home .section-heading p{color:var(--game-muted);font-size:16px;line-height:1.7}
+.pushcraft-home .section-heading .game-kicker{color:var(--game-gold);font-size:14px}
+.game-text-link{color:var(--game-gold);font-size:16px;text-decoration:underline;text-underline-offset:6px;line-height:1.6}
+.game-trailer{position:relative;display:block;width:100%;padding:0;aspect-ratio:16/9;border:1px solid #49515a;border-radius:10px;overflow:hidden;background:#070b0f}
+.game-trailer img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.game-trailer:hover img{transform:scale(1.015)}
+.game-play{position:absolute;left:28px;bottom:28px;display:flex;align-items:center;gap:12px;background:#111820ed;color:#fff;padding:16px 24px;border:1px solid #8c969d;border-radius:5px;font-size:18px;font-weight:600}
+.game-play svg{color:var(--game-gold)}
+.pushcraft-home .game-features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:42px;padding-top:0;border-bottom:1px solid #38414b}
+.game-features article{border-top:2px solid var(--game-gold);padding-top:25px}
+.game-features h3{font-size:26px;letter-spacing:-.03em;line-height:1.25;margin:0 0 18px}
+.game-features p,.game-creator p,.game-closing p,.game-project-credit p{color:var(--game-muted);font-size:17px;line-height:1.8}
+.game-features .game-kicker{font-size:14px}
+.pushcraft-home .project-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.pushcraft-home .project-gallery figure{margin:0}
+.pushcraft-home .project-gallery figure>div{border:1px solid #414c56;border-radius:7px;overflow:hidden}
+.pushcraft-home .project-gallery img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.pushcraft-home .project-gallery figcaption{font-size:14px;color:var(--game-muted);padding-top:12px}
+.game-creator{display:grid;grid-template-columns:1fr 1fr;gap:80px;border-top:1px solid #38414b;border-bottom:1px solid #38414b}
+.game-creator .large-copy{font-size:23px;color:var(--game-text);line-height:1.6;margin-top:0}
+.pushcraft-home .game-creator .game-kicker{color:var(--game-gold);font-size:14px}
+.game-other-work .home-work-grid{grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:35px}
+.pushcraft-home .project-card{color:var(--game-text)}
+.pushcraft-home .project-card p,.pushcraft-home .project-meta{color:var(--game-muted)}
+.pushcraft-home .project-card h3{font-size:25px}
+.pushcraft-home .project-num{display:none}
+.pushcraft-home .game-closing{text-align:center;border-top:1px solid #38414b;background:radial-gradient(ellipse at center bottom,#33301d,#101419 75%)}
+.game-closing .button{margin-top:15px}
+.game-project-head h1{font-size:clamp(64px,10vw,120px);letter-spacing:-.06em;margin:10px 0 25px;color:var(--game-gold)}
+.game-project-head .large-copy{max-width:850px;font-size:22px;line-height:1.7;color:var(--game-muted)}
+.game-project-credit{border-top:1px solid #38414b}
+.game-project-credit p{max-width:760px}
+.pushcraft-video-feature{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center;margin-bottom:70px;padding-bottom:40px;border-bottom:1px solid var(--line)}
+@media(max-width:800px){.pushcraft-hero{min-height:730px}.pushcraft-home .section{padding-top:55px;padding-bottom:55px}.pushcraft-hero::before{background:linear-gradient(90deg,#090d12ed,#090d12b5),linear-gradient(0deg,#101419,transparent)}.pushcraft-home .game-features{grid-template-columns:1fr;gap:28px;padding-top:0}.game-creator{grid-template-columns:1fr;gap:30px}.game-other-work .home-work-grid{grid-template-columns:1fr}.hero-bottom-note{display:none}.creator-credit{margin-bottom:30px}.game-hero-facts{gap:16px}.pushcraft-home .section-heading{align-items:start}.game-creator .large-copy{font-size:21px}}
+@media(max-width:520px){.pushcraft-home .project-gallery{grid-template-columns:1fr}.pushcraft-hero h1{font-size:66px}.pushcraft-hero{min-height:760px}.game-actions{align-items:stretch;flex-direction:column}.game-actions .button{justify-content:center}.game-hero-facts{flex-direction:column;gap:12px}.game-play{left:12px;bottom:12px;font-size:15px;padding:12px 14px}.game-play svg{width:19px}.creator-credit{font-size:13px}.creator-credit small{font-size:13px}.game-kicker{font-size:12px}.pushcraft-home .section-heading{flex-direction:column;gap:20px}.pushcraft-video-feature{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.game-trailer img{transition:none}.game-trailer:hover img{transform:none}}
+.pushcraft-home{--text:#f4f4ed;--muted:#bdc4cb;--line:#414c56;--accent:#ffce55;--surface:#1a2027;--paper:#1a2027}
+.pushcraft-home h1,.pushcraft-home h2,.pushcraft-home h3,.pushcraft-home .game-tagline{color:var(--game-text)}
+body:has(.pushcraft-home) .site-header,body:has(.pushcraft-home) .footer{--text:#f4f4ed;--muted:#bdc4cb;--line:#38414b;--bg:#101419;--paper:#1a2027;--accent:#ffce55;--inverse:#101419;color:#f4f4ed;background:#101419}
+body:has(.pushcraft-home) .site-header .brand-star{color:#ffce55}
+body:has(.pushcraft-home) .site-header nav{background:#101419}

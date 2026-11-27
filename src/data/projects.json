@@ -1,5 +1,44 @@
 [
   {
+    "slug": "pushcraft",
+    "title": "Think. Push. Craft. Share.",
+    "name": "PushCraft",
+    "category": "Game Development",
+    "tags": [
+      "Unity",
+      "C#",
+      "Puzzle",
+      "Level editor"
+    ],
+    "status": "In development",
+    "featured": true,
+    "published": true,
+    "role": "Independent game developer",
+    "platform": "PC · Steam",
+    "summary": "A 3D crate-pushing puzzle game with 163 puzzles and challenges. Trigger chain reactions with ice, lava and minecarts, or build and share your own levels.",
+    "challenge": "Design interconnected puzzles where one small move can open an entirely new route.",
+    "solution": "Develop a single-player puzzle adventure spanning warehouses, mines, frozen facilities, molten factories and experimental labs, with an integrated level editor.",
+    "features": [
+      "163 puzzles and challenges",
+      "Ice, lava, minecarts, portals and switches",
+      "Step-count challenges and three-star ratings",
+      "Integrated level editor with test play",
+      "Level export and Steam Workshop sharing"
+    ],
+    "implementation": "Built in Unity and C#, with interconnected gameplay systems, an integrated level editor and Steam Workshop support.",
+    "videos": [],
+    "visual": "puzzle",
+    "outcome": "Coming soon on Steam. Add PushCraft to your wishlist for launch updates.",
+    "image": "pushcraft-steam-0",
+    "gallery": [],
+    "externalLinks": [
+      {
+        "label": "Wishlist PushCraft on Steam",
+        "url": "https://store.steampowered.com/app/5395570/PushCraft/"
+      }
+    ]
+  },
+  {
     "slug": "interactive-museum",
     "title": "A complete museum experience system.",
     "name": "Museum Experience & Display Management System",
@@ -121,33 +160,6 @@
       "N2zaSRNP0xc"
     ],
     "outcome": "Contributed to a wider product and service portfolio historically reaching 1,000+ schools and approximately 500,000 students and teachers; these are team product reach figures."
-  },
-  {
-    "slug": "pushcraft",
-    "title": "Coming soon.",
-    "name": "Pushcraft",
-    "category": "Game Development",
-    "tags": [
-      "Unity",
-      "C#"
-    ],
-    "status": "In development",
-    "featured": true,
-    "published": true,
-    "role": "Independent game development",
-    "platform": "In development",
-    "summary": "An independent 3D puzzle game in development.",
-    "challenge": "Details will be revealed closer to launch.",
-    "solution": "Currently in development.",
-    "features": [
-      "Coming soon"
-    ],
-    "implementation": "Further details are under wraps.",
-    "videos": [],
-    "visual": "puzzle",
-    "outcome": "In development. Stay tuned for the reveal.",
-    "image": "pushcraft-gameplay",
-    "gallery": []
   },
   {
     "slug": "mobile-3d-map",

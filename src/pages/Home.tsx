@@ -1,20 +1,30 @@
-import showreel from '../data/showreel.json';
 import { Link } from 'react-router-dom';
-import { ArrowUpRight, ArrowRight, Play, Code2, Layers, Gamepad2, Globe2 } from 'lucide-react';
-import { Eyebrow, ProjectCard, VideoCard, ContactCTA, projects, asset, type Video } from '../main';
-import videos from '../data/videos.json';
+import { Play, Gamepad2, Boxes, Wrench, Monitor } from 'lucide-react';
+import { ProjectCard, asset, projects, type Video } from '../main';
+import trailer from '../data/pushcraft-trailer.json';
+import showreel from '../data/showreel.json';
+import PushcraftShowcase from '../components/PushcraftShowcase';
 
-export default function Home({onPlay}:{onPlay:(v:Video)=>void}){
- const museumFilm=videos.find(v=>v.id==='PtBtphgHb9n')!;
-
- const featured=['interactive-museum','mobile-3d-map','prime-press-e-kit','pushcraft'].map(id=>projects.find(p=>p.slug===id)!);
- return <>
- <section className="hero section"><div className="hero-copy"><div className="hello"><img className="intro-avatar" src={asset('media/profile/romany-samir-portrait.jpg')} alt="Romany Samir" width="56" height="56"/><span className="dot"/> SOFTWARE ENGINEER · CAIRO, EGYPT</div><h1>Romany<br/><span>Samir.</span><span className="name-star" aria-hidden="true">✳</span></h1><p className="hero-role">Unity developer. Interactive problem solver.</p><p className="hero-description">I build games, museum experiences and educational software — from the first idea to the finished interaction.</p><div className="hero-actions"><Link className="button primary" to="/portfolio">Explore my work <ArrowUpRight size={18}/></Link><Link className="text-button" to="/about">A little about me <ArrowRight size={17}/></Link></div></div><div className="hero-showcase"><div className="showcase-top"><span>REAL PROJECTS. REAL INTERACTION.</span><span>01 / SELECTED</span></div><button className="hero-film showreel-film" onClick={()=>onPlay(showreel)} aria-label="Play the 60-second portfolio showreel"><img src={asset(showreel.thumbnail)} alt="Romany Samir’s 60-second portfolio showreel: museum, XR, educational software and Pushcraft highlights" fetchPriority="high" width="960" height="540"/><span className="hero-film-play"><Play size={23} fill="currentColor"/> <span>Watch the 60-second showreel</span></span></button><div className="hero-film-caption"><div><small>ONE MINUTE / SELECTED WORK</small><h2>A minute of<br/>interactive experiences.</h2></div><Link to="/videos" aria-label="Explore all project videos"><ArrowUpRight/></Link></div><span className="handwritten">60 seconds. Selected work. ↗</span></div></section>
- <section className="practice-strip"><span><Code2/>Software engineering</span><span><Layers/>Museums & XR</span><span><Gamepad2/>Game development</span><span><Globe2/>Educational technology</span></section>
- <section className="section" id="selected"><div className="section-heading"><div><Eyebrow>THE WORK</Eyebrow><h2>Made to be<br/><em>interacted with.</em></h2></div><div><p>A selection of projects I’ve developed.<br/>Choose a project to see the details and videos.</p><Link className="inline-link" to="/portfolio">All projects <ArrowUpRight size={18}/></Link></div></div><div className="home-work-grid">{featured.map((p,i)=><ProjectCard key={p.slug} project={p} index={i}/>)}</div></section>
- <section className="museum-feature section"><div className="museum-copy"><Eyebrow>FEATURED / MUSEUM EXPERIENCE</Eyebrow><h2>Prophet’s<br/>Biography<br/><em>Museum.</em></h2><p>A complete system for designing, running and controlling museum screens — with remote control and experiences delivered on mobile devices or exhibition displays. Includes my work for the Prophet’s Biography Museum.</p><div className="museum-actions"><button className="button primary" onClick={()=>onPlay(museumFilm)}><Play size={16} fill="currentColor"/> Watch the experience</button><Link className="inline-link" to="/projects/interactive-museum">View project <ArrowUpRight size={18}/></Link></div></div><div className="museum-visual"><button onClick={()=>onPlay(museumFilm)} aria-label="Play Prophet’s Biography Museum demonstration"><img src={asset(museumFilm.thumbnail)} alt="Visitors interacting with a large museum display" loading="lazy" width="960" height="540"/><span className="play-circle"><Play size={25} fill="currentColor"/></span></button><div className="museum-note"><span>From the KSA Behance collection</span><Link to="/visual-work">5 original films <ArrowUpRight size={16}/></Link></div></div></section>
- <section className="section"><div className="section-heading"><div><Eyebrow>PRESS PLAY</Eyebrow><h2>Less explaining.<br/><em>More showing.</em></h2></div><Link className="inline-link" to="/videos">All videos <ArrowUpRight size={18}/></Link></div><div className="video-grid">{[videos.find(v=>v.id==='Ctmsq2Uw6HS')!,videos.find(v=>v.id==='TxiQpTfssKy')!,videos.find(v=>v.id==='pBzIDb4jhnQ')!].map(v=><VideoCard key={v.id} video={v} onPlay={onPlay}/>)}</div></section>
- <section className="about-home section"><div><Eyebrow>THE PERSON BEHIND THE PROJECTS</Eyebrow><h2>Technical depth.<br/><em>A creative perspective.</em></h2><Link className="inline-link" to="/about">More about me <ArrowUpRight size={18}/></Link></div><div><p className="large-copy">I’m a software engineer with a background in Unity development, educational technology and technical direction.</p><p>I moved from IT and interactive multimedia into leading technical production at Prime Press, then into freelance software and immersive experiences. I care about clear systems, useful tools and interactions that make sense.</p><div className="reach-note"><Globe2 size={20}/><p>Educational work spanning Egypt, Arab markets, Greece and Latin America, including Mexico. Reach belongs to the products and teams I contributed to.</p></div><Link to="/experience" className="inline-link">My full experience <ArrowUpRight size={18}/></Link></div></section>
- <ContactCTA/>
- </>;
+export default function Home({ onPlay }: { onPlay: (video: Video) => void }) {
+  const otherWork = ['interactive-museum', 'prime-press-e-kit', 'mobile-3d-map']
+    .map(slug => projects.find(project => project.slug === slug)!);
+  return <div className="pushcraft-home">
+    <section className="pushcraft-hero">
+      <img className="pushcraft-backdrop" src={asset('media/projects/pushcraft-steam-0.jpg')} alt="" fetchPriority="high" />
+      <div className="pushcraft-hero-content section">
+        <Link className="creator-credit" to="/about"><img src={asset('media/profile/romany-samir-portrait.jpg')} alt="" width="44" height="44" /><span>ROMANY SAMIR <small>Independent game developer · Cairo, Egypt</small></span></Link>
+        <p className="game-kicker">MY INDEPENDENT GAME · COMING SOON ON STEAM</p>
+        <h1>Push<span>Craft</span><span className="game-title-dot">.</span></h1>
+        <p className="game-tagline">Think. Push. Craft. Share.</p>
+        <p className="game-intro">One crate can change everything. A 3D puzzle game about clever moves, surprising chain reactions and the worlds you create.</p>
+        <div className="game-actions"><a className="button steam-button" href="https://store.steampowered.com/app/5395570/PushCraft/" target="_blank" rel="noreferrer"><Gamepad2 size={20} /> Wishlist on Steam</a><button className="button game-secondary" onClick={() => onPlay(trailer)}><Play size={18} fill="currentColor" /> Watch the trailer</button></div>
+        <div className="game-hero-facts"><span><Boxes size={17} /> 163 puzzles & challenges</span><span><Wrench size={17} /> Build & share levels</span><span><Monitor size={17} /> PC · Single-player</span></div>
+      </div>
+      <span className="hero-bottom-note">DESIGNED & DEVELOPED BY ROMANY SAMIR</span>
+    </section>
+    <PushcraftShowcase onPlay={onPlay} />
+    <section className="game-creator section"><div><p className="game-kicker">THE DEVELOPER</p><h2>I’m Romany.<br />I build things<br /><em>you can play.</em></h2></div><div><p className="large-copy">I’m the independent developer behind PushCraft, bringing together game systems, interactive design and a hands-on approach to building in Unity.</p><p>My journey started with networks and technical support, grew into educational multimedia and technical leadership, and led me to making games and immersive software.</p><div className="game-actions"><Link className="button game-secondary" to="/about">Meet the developer</Link><Link className="game-text-link" to="/resume">View my résumé</Link></div></div></section>
+    <section className="section game-other-work"><div className="section-heading"><div><p className="game-kicker">BEYOND PUSHCRAFT</p><h2>A wider world<br />of interactive work.</h2></div><button className="game-text-link" onClick={() => onPlay(showreel)}>Watch my portfolio showreel</button></div><div className="home-work-grid">{otherWork.map(project => <ProjectCard project={project} key={project.slug} />)}</div><Link className="game-text-link" to="/portfolio">Explore all projects</Link></section>
+    <section className="game-closing section"><p className="game-kicker">YOUR NEXT PUZZLE IS WAITING</p><h2>Make your next move.</h2><p>Add PushCraft to your wishlist and get notified when it launches.</p><a className="button steam-button" href="https://store.steampowered.com/app/5395570/PushCraft/" target="_blank" rel="noreferrer">Wishlist on Steam</a></section>
+  </div>;
 }
