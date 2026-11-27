@@ -89,6 +89,7 @@
 @media(prefers-reduced-motion:reduce){.game-trailer img{transition:none}.game-trailer:hover img{transform:none}}
 .pushcraft-home{--text:#f4f4ed;--muted:#bdc4cb;--line:#414c56;--accent:#ffce55;--surface:#1a2027;--paper:#1a2027}
 .pushcraft-home h1,.pushcraft-home h2,.pushcraft-home h3,.pushcraft-home .game-tagline{color:var(--game-text)}
-body:has(.pushcraft-home) .site-header,body:has(.pushcraft-home) .footer{--text:#f4f4ed;--muted:#bdc4cb;--line:#38414b;--bg:#101419;--paper:#1a2027;--accent:#ffce55;--inverse:#101419;color:#f4f4ed;background:#101419}
+body:has(.pushcraft-home){background:#101419}
+body:has(.pushcraft-home) .site-header,body:has(.pushcraft-home) .footer{--text:#f4f4ed;--muted:#bdc4cb;--line:#38414b;--bg:#101419;--surface:#29333d;--paper:#1a2027;--accent:#ffce55;--inverse:#101419;color:#f4f4ed;background:#101419}
 body:has(.pushcraft-home) .site-header .brand-star{color:#ffce55}
 body:has(.pushcraft-home) .site-header nav{background:#101419}
